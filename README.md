@@ -1,4 +1,4 @@
-# Hola, soy Angelica Sot 👋
+# Hola, soy Angelica Murillo 👋
 
 Ingeniera en Desarrollo de Software.
 
