@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hola, soy Angelica Sot 👋
 
-<!--
-**AGSoluciones-SOF/AGSoluciones-SOF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniera en Desarrollo de Software.
 
-Here are some ideas to get you started:
+💻 Desarrollo Web
+⚙️ Sistemas Administrativos
+🏥 Soluciones para Clínicas y Laboratorios
+📱 Aplicaciones Web
+☁️ Automatización de Procesos
+🧪 QA Testing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías
+
+- HTML
+- CSS
+- JavaScript
+- PHP
+- Python
+- MySQL
+- Git
+- GitHub
+
+## Contacto
+
+📧 ingesof969@gmail.com
+
+🌐 https://agsolucionessoft.com.mx/     
+
+📱 WhatsApp: 52 5638370555
